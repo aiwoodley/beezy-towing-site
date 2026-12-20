@@ -129,24 +129,3 @@ address{font-style:normal;font-weight:700;font-size:1.05rem}
   #auth-letter{position:absolute;left:0;top:0;border:0;background:#fff}
 }
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
-
-.demo-banner{background:#fff3b0;color:#111;text-align:center;font-size:.85rem;font-weight:700;padding:6px 12px}
-
-/* Beezy Bot (demo) */
-  .bb-btn{position:fixed;right:16px;bottom:76px;z-index:60;background:#e0007a;color:#fff;border:0;border-radius:999px;padding:10px 14px;font:800 .9rem system-ui,sans-serif;box-shadow:0 6px 20px rgba(0,0,0,.25);cursor:pointer}
-  .bb-panel{position:fixed;right:12px;left:12px;bottom:76px;z-index:61;max-width:380px;margin-left:auto;background:#fff;color:#111;border-radius:16px;box-shadow:0 10px 40px rgba(0,0,0,.35);display:flex;flex-direction:column;max-height:70vh;font-family:system-ui,sans-serif}
-  .bb-panel[hidden]{display:none}
-  .bb-head{background:#111;color:#fff;padding:12px 16px;border-radius:16px 16px 0 0;display:flex;justify-content:space-between;align-items:center;font-weight:800}
-  .bb-head button{background:none;border:0;color:#fff;font-size:1.4rem;cursor:pointer;line-height:1}
-  .bb-log{padding:12px;overflow-y:auto;flex:1;display:flex;flex-direction:column;gap:8px}
-  .bb-msg{padding:10px 12px;border-radius:12px;max-width:85%;line-height:1.4;font-size:.95rem}
-  .bb-msg a{color:#e0007a;font-weight:700}
-  .bb-bot{background:#f2f2f2;align-self:flex-start}
-  .bb-me{background:#e0007a;color:#fff;align-self:flex-end}
-  .bb-chips{display:flex;flex-wrap:wrap;gap:6px;padding:0 12px 8px}
-  .bb-chips button{border:1px solid #e0007a;background:#fff;color:#e0007a;border-radius:999px;padding:6px 10px;font:600 .85rem system-ui,sans-serif;cursor:pointer}
-  .bb-form{display:flex;gap:6px;padding:10px;border-top:1px solid #eee}
-  .bb-form input{flex:1;min-height:44px;border:1px solid #999;border-radius:10px;padding:8px 10px;font:inherit}
-  .bb-form button{background:#111;color:#fff;border:0;border-radius:10px;padding:0 14px;font-weight:800;cursor:pointer}
-  .bb-note{font-size:.75rem;color:#666;padding:0 12px 10px}
-  @media (min-width:900px){.bb-btn,.bb-panel{bottom:20px}}

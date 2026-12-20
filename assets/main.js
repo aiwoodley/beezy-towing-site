@@ -2,7 +2,6 @@
 
 // Posted rates (owner-approved values from the concept).
 const RATES = { base: 175, storagePerDay: 29 };
-const DEMO = true;
 const DISPATCH_SMS = '+19548644847';
 const money = n => '$' + n.toLocaleString('en-US', { maximumFractionDigits: 2 });
 
@@ -75,7 +74,6 @@ document.querySelectorAll('#dispatch-form, #pm-form').forEach(form => {
     const status = form.querySelector('.form-status');
     if (!form.checkValidity()) { form.reportValidity(); return; }
     const btn = form.querySelector('button[type=submit]');
-    if (DEMO) { status.textContent = 'Demo: on the live site this goes straight to Beezy dispatch.'; return; }
     btn.disabled = true;
     status.textContent = 'Sending…';
     try {

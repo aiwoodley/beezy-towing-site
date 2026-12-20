@@ -1,8 +1,16 @@
-# Beezy Towing website
+# Beezy Towing site
 
-Built by Woodley Solutions for Beezy Towing, Transport & Recovery LLC.
+Static HTML/CSS/JS on Netlify. Online form submissions are verified with Cloudflare Turnstile in `netlify/functions/dispatch.js`.
+Pages: / · /impound/ · /property-managers/ · /privacy/ · 404
 
-- `main`: demo build (noindex, demo banner, static Beezy Bot, online form send disabled). Netlify publishes the repo root; no build command.
-- `launch`: production build (Turnstile-verified Netlify Function, sitemap, canonical URLs). Needs {{DOMAIN}}, {{TURNSTILE_SITE_KEY}}, {{CONTACT_EMAIL}} and Netlify env vars TURNSTILE_SECRET_KEY and DISPATCH_WEBHOOK_URL before it goes live.
+## Still to fill before launch
+{{DOMAIN}}, {{TURNSTILE_SITE_KEY}}, {{CONTACT_EMAIL}}, {{PRIVACY_DATE}}, {{RETENTION_PERIOD_TEXT}}, {{OTHER_PROCESSORS_E_G_DISPATCH_TOOL}}
+Find them all: grep -rn "{{" .
 
-Nothing goes live without Woodley's approval of the exact content.
+## Netlify environment variables (Site settings > Environment variables)
+- TURNSTILE_SECRET_KEY
+- DISPATCH_WEBHOOK_URL   (e.g. a Zapier/Make hook that texts or emails dispatch)
+
+## Deploy (only after Woodley approves the exact content)
+Preview:    npx netlify-cli deploy --dir=. --functions=netlify/functions
+Production: npx netlify-cli deploy --prod --dir=. --functions=netlify/functions
